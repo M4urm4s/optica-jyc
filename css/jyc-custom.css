@@ -1,0 +1,120 @@
+/* === COLORES CORPORATIVOS ÓPTICA J&C === */
+:root {
+  --color-primary: #0E4D5F;
+  --color-secondary: #E8D5C0;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+}
+
+.btn-primary {
+  background-color: #0E4D5F;
+  border-color: #0E4D5F;
+}
+
+.btn-primary:hover {
+  background-color: #E8D5C0;
+  border-color: #E8D5C0;
+  color: #0E4D5F;
+}
+
+.btn-secondary {
+  background-color: #E8D5C0;
+  border-color: #E8D5C0;
+  color: #0E4D5F;
+}
+
+.btn-secondary:hover {
+  background-color: #FFFFFF;
+  border-color: #FFFFFF;
+  color: #0E4D5F;
+}
+
+.text-primary {
+  color: #0E4D5F !important;
+}
+
+.bg-primary {
+  background-color: #0E4D5F !important;
+}
+
+.navbar {
+  border-bottom: 3px solid #E8D5C0;
+}
+
+.hero-jyc {
+  background-color: #0E4D5F;
+  padding: 100px 40px;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.hero-jyc h1 {
+  color: #E8D5C0;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero-jyc p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+#catalogo .img-fluid {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.gallery-row .img-fluid {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* === BOTON FLOTANTE WHATSAPP === */
+.whatsapp-jyc {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: #25D366;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-jyc:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.whatsapp-jyc svg {
+  width: 34px;
+  height: 34px;
+  fill: #FFFFFF;
+}
+
+@media (max-width: 575px) {
+  .whatsapp-jyc {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    left: 15px;
+  }
+  .whatsapp-jyc svg {
+    width: 29px;
+    height: 29px;
+  }
+}
